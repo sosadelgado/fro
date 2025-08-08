@@ -1,0 +1,9 @@
+.lightning-flash {
+  animation: flash 1.5s ease-in-out;
+}
+
+@keyframes flash {
+  0% { background-color: #facc15; }
+  50% { background-color: #000000; }
+  100% { background-color: transparent; }
+}
